@@ -1,31 +1,74 @@
-# 🕒 Digital Clock
+# Digital Clock
 
-> A modern, real-time digital clock with a sleek glassmorphism UI.
+A live digital clock built with HTML, CSS, and vanilla JavaScript. It shows the current time in real-time, updates every second, and has a clean neon-glow interface.
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+## Live Demo
 
-### ✨ Live Demo
-> [Click here to view live](https://laiba-sarwar87.github.io/Digital-Clock/)
+[Open Digital Clock](https://laiba-sarwar87.github.io/Digital-Clock/)
 
-### 📸 Preview
-![Preview](preview.png.jpeg)
+![Digital Clock Screenshot](screenshot.png)
 
-### 🚀 Features
-- ⏰ Real-time hours, minutes, seconds
-- 📅 Current date and day display
-- 🌗 AM / PM format
-- 🎨 Glassmorphism + Animated gradient background
-- 📱 Fully responsive for mobile & desktop
-- ⚡ No frameworks - Pure HTML, CSS, JS
+## Features
 
-### 🛠️ Built With
-- **HTML5** - Structure
-- **CSS3** - Glassmorphism, Animations, Flexbox
-- **JavaScript** - `setInterval()` for real-time clock logic
+- **Live time display** that updates every second
+- **Hours, Minutes, Seconds** with AM / PM format
+- **Current date display** with day, date and month
+- **Dark neon-glow UI** with centered clock card
+- **Responsive design** for desktop and mobile screens
+- **No frameworks, libraries, backend, or build process**
 
-### 💻 How to Run Locally
-```bash
-# 1. Clone the repo
-git clone https://github.com
+## How It Works
+
+1. Open the **Live Demo** or `index.html`.
+2. The clock will automatically start showing the current time.
+3. Time updates every second using JavaScript `setInterval`.
+4. Date changes automatically at midnight.
+
+## Technologies Used
+
+| Technology | Purpose |
+| --- | --- |
+| HTML5 | Page structure and clock display |
+| CSS3 | Neon styling and centered layout |
+| JavaScript | Getting current time, formatting, and live updates |
+
+## Project Structure
+
+    Digital-Clock/
+    ├── index.html
+    ├── style.css
+    ├── script.js
+    └── README.md
+
+## What I Learned
+
+- JavaScript `Date` object to get current time
+- Using `setInterval` for live updates
+- Formatting time in 12-hour format with AM / PM
+- Building a centered layout with CSS
+
+## Future Improvements
+
+- Add 12-hour / 24-hour toggle button
+- Add stopwatch and timer mode
+- Add different themes (Light, Dark, Neon)
+- Add alarm functionality
+
+## Run Locally
+
+Clone the repository:
+
+    git clone https://github.com/laiba-sarwar87/Digital-Clock.git
+    cd Digital-Clock
+
+Then open `index.html` in a web browser. No package installation, server, or build step is required.
+
+## License
+
+This project is open source and available for learning purposes.
+
+## Author
+
+**Laiba Sarwar**
+
+GitHub: [@laiba-sarwar87](https://github.com/laiba-sarwar87)
