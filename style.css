@@ -1,35 +1,42 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
+
 body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    background: #0a0a23;
-    font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url('background.jpg');
+  background-size: cover;
+  background-position: center;
+  font-family: 'Orbitron', sans-serif;
+  overflow: hidden;
 }
-.clock-container {
-    background: #1a1a3e;
-    padding: 50px 70px;
-    border-radius: 20px;
-    box-shadow: 0 0 40px rgba(0, 255, 255, 0.3);
-    text-align: center;
+
+.clock-box {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(200, 150, 255, 0.6);
+  border-radius: 20px;
+  padding: 30px 50px;
+  text-align: center;
+  box-shadow: 0 0 40px rgba(180, 100, 255, 0.5);
 }
+
 #time {
-    font-size: 80px;
-    color: #c2e8e8;
-    font-weight: bold;
-    letter-spacing: 5px;
-    text-shadow: 0 0 5px #8cbbf7;
-    margin-bottom: 15px;
+  font-size: 90px;
+  color: #e6ccff;
+  text-shadow: 0 0 20px #b366ff, 0 0 40px #a100ff;
+  letter-spacing: 5px;
 }
 
 #date {
-    font-size: 30px;
-    color: #07d4ef;
-    letter-spacing: 2px;
-    opacity: 0.8;
+  margin-top: 10px;
+  font-size: 18px;
+  color: white;
+  letter-spacing: 2px;
 }
