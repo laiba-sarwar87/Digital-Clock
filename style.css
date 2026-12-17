@@ -9,7 +9,7 @@ body {
   width: 100vw;
   background-color: #000;
   background-image: url('background.jpg');
-  background-size: 100% 100%;
+  background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   font-family: 'Orbitron', sans-serif;
