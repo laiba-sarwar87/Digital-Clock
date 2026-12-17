@@ -17,7 +17,6 @@ body {
   font-family: 'Digital-7', sans-serif;
 }
 
-/* PEECHE WALI PIC - HALKI SI BLUR */
 body::before {
   content: '';
   position: absolute;
@@ -29,52 +28,40 @@ body::before {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  filter: blur(2px);
+  filter: blur(4px);
   transform: scale(1.05);
   z-index: -1;
 }
-/* TIME - PIC WALE BOX KE ANDAR */
+
+/* AB YE WALA BOX PIC WALE BOX KE ANDAR HOGA */
 .clock-box {
-  position: absolute;
-  right: 10%;
-  top: 42%; /* pehle 50% tha, ab thora upar kar diya */
-  transform: translateY(-50%);
-  width: 38%; /* pehle 420px tha, ab chota kar diya taake bahar na nikle */
-  padding: 20px 10px;
-  text-align: center;
-  background: transparent; /* apna alag box khatam, pic wala box hi nazar aayega */
-  border: none;
-  box-shadow: none;
-  backdrop-filter: none;
+  position: absolute !important;
+  left: 52% !important;
+  right: auto !important;
+  top: 38% !important;
+  transform: translateY(-50%) !important;
+  width: 42% !important;
+  max-width: 560px;
+  text-align: center !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  padding: 0 !important;
 }
 
 #time {
-  font-size: 52px; /* pehle 68px tha, ab chota kiya taake andar fit ho */
+  font-size: 4.2vw !important; /* ab ye khud hi chota bara ho jayega, bahar nahi niklega */
   color: #ffffff;
   letter-spacing: 2px;
-  text-shadow: 0 0 15px rgba(255, 220, 150, 0.9);
-  white-space: nowrap; /* time ek hi line me rahega, tootega nahi */
-}
-
-#date {
-  margin-top: 8px;
-  font-size: 18px;
-  color: #ffffff;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-}
-
-#time {
-  font-size: 90px;
-  font-weight: normal;
-  color: #ffffff;
-  letter-spacing: 5px;
+  white-space: nowrap !important;
+  line-height: 1;
   text-shadow: 0 0 15px rgba(255, 220, 150, 0.9);
 }
 
 #date {
-  margin-top: 8px;
-  font-size: 32px;
+  margin-top: 6px;
+  font-size: 1.6vw !important;
   color: #ffffff;
   letter-spacing: 4px;
   text-transform: uppercase;
