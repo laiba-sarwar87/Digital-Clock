@@ -6,37 +6,98 @@
 
 body {
   height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  width: 100vw;
+  background-color: #0d021a;
+  /* YAHAN PIC KA ADDRESS HAI - agar pic ka naam background.jpg hai to yehi rahega */
   background-image: url('background.jpg');
   background-size: cover;
   background-position: center;
-  font-family: 'Orbitron', sans-serif;
+  background-repeat: no-repeat;
+  font-family: 'Share Tech Mono', monospace;
   overflow: hidden;
+  position: relative;
 }
 
 .clock-box {
-  background: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(200, 150, 255, 0.6);
-  border-radius: 20px;
-  padding: 30px 50px;
+  position: absolute;
+  top: 33.5%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 38%;
+  max-width: 380px;
+  padding: 22px 10px 18px;
   text-align: center;
-  box-shadow: 0 0 40px rgba(180, 100, 255, 0.5);
+  background: rgba(150, 0, 255, 0.08);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  border: 2px solid rgba(200, 130, 255, 0.9);
+  border-radius: 18px;
+  box-shadow: 0 0 25px rgba(170, 0, 255, 0.8),
+              inset 0 0 20px rgba(180, 100, 255, 0.35);
+  animation: glowPulse 2.5s ease-in-out infinite alternate;
 }
 
 #time {
-  font-size: 90px;
+  font-size: clamp(32px, 6.5vw, 58px);
   color: #e6ccff;
-  text-shadow: 0 0 20px #b366ff, 0 0 40px #a100ff;
-  letter-spacing: 5px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px #d8b4fe,
+               0 0 18px #a855f7,
+               0 0 35px #a100ff;
 }
 
 #date {
-  margin-top: 10px;
-  font-size: 18px;
-  color: white;
+  margin-top: 6px;
+  font-size: clamp(14px, 2.5vw, 21px);
+  color: #fff;
   letter-spacing: 2px;
+  text-shadow: 0 0 10px #a855f7;
+}
+
+/* Light Rays - Motion wali */
+.rays {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 380px;
+  height: 220px;
+  pointer-events: none;
+}
+
+.ray {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 3px;
+  height: 100%;
+  background: linear-gradient(to top, rgba(170, 0, 255, 0.9), transparent);
+  box-shadow: 0 0 15px 2px rgba(180, 100, 255, 0.9);
+  transform-origin: bottom center;
+  opacity: 0.7;
+  filter: blur(1px);
+  animation: rayMove 2.5s ease-in-out infinite alternate;
+}
+
+.ray1 { transform: translateX(-120px) rotate(-28deg); animation-delay: 0s; }
+.ray2 { transform: translateX(-60px) rotate(-14deg); animation-delay: 0.3s; }
+.ray3 { transform: translateX(0) rotate(0deg); height: 120%; animation-delay: 0.6s; }
+.ray4 { transform: translateX(60px) rotate(14deg); animation-delay: 0.9s; }
+.ray5 { transform: translateX(120px) rotate(28deg); animation-delay: 1.2s; }
+
+@keyframes rayMove {
+  0% { opacity: 0.4; transform: scaleY(0.85); filter: blur(2px); }
+  100% { opacity: 0.9; transform: scaleY(1.1); filter: blur(0.5px); }
+}
+
+@keyframes glowPulse {
+  0% { box-shadow: 0 0 20px rgba(170, 0, 255, 0.5), inset 0 0 15px rgba(180, 100, 255, 0.2); }
+  100% { box-shadow: 0 0 40px rgba(170, 0, 255, 0.9), inset 0 0 25px rgba(180, 100, 255, 0.4); }
+}
+
+@media (max-width: 600px) {
+  .clock-box {
+    width: 72%;
+    top: 34%;
+  }
 }
