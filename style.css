@@ -4,18 +4,20 @@
   box-sizing: border-box;
 }
 
+@font-face {
+  font-family: 'Digital-7';
+  src: url('https://cdn.jsdelivr.net/gh/keshavgaur/digital-7@master/digital-7.ttf');
+}
+
 body {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
   position: relative;
-  font-family: 'Orbitron', sans-serif;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  font-family: 'Digital-7', sans-serif;
 }
 
-/* PEeche WALI PIC - HALKI SI BLUR */
+/* PEECHE WALI PIC - HALKI SI BLUR */
 body::before {
   content: '';
   position: absolute;
@@ -27,36 +29,36 @@ body::before {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  /* YE WALI LINE BLUR KE LIYE HAI - 4px matlab halki si blur */
-  filter: blur(4px);
+  filter: blur(2px);
   transform: scale(1.05);
   z-index: -1;
 }
 
-/* AAGE WALA BOX - BILKUL DARMIYAN MEIN */
+/* AAGE WALA BOX - AB RIGHT SIDE PE */
 .clock-box {
-  width: 420px;
-  padding: 35px 20px;
+  position: absolute;
+  right: 5%;
+  top: 50%;
+  transform: translateY(-50%);
   text-align: center;
-  background: rgba(0, 0, 0, 0.35);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  border-radius: 20px;
-  box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 10px;
 }
 
 #time {
-  font-size: 68px;
-  font-weight: 900;
+  font-size: 90px;
+  font-weight: normal;
   color: #ffffff;
-  letter-spacing: 3px;
+  letter-spacing: 5px;
   text-shadow: 0 0 15px rgba(255, 220, 150, 0.9);
 }
 
 #date {
-  margin-top: 12px;
-  font-size: 19px;
+  margin-top: 8px;
+  font-size: 32px;
   color: #ffffff;
-  letter-spacing: 3px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
 }
