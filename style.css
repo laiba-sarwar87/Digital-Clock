@@ -8,7 +8,6 @@ body {
   height: 100vh;
   width: 100vw;
   background-color: #0d021a;
-  /* YAHAN PIC KA ADDRESS HAI - agar pic ka naam background.jpg hai to yehi rahega */
   background-image: url('background.jpg');
   background-size: cover;
   background-position: center;
