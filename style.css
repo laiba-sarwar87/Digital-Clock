@@ -33,18 +33,35 @@ body::before {
   transform: scale(1.05);
   z-index: -1;
 }
-
-/* AAGE WALA BOX - AB RIGHT SIDE PE */
+/* TIME - PIC WALE BOX KE ANDAR */
 .clock-box {
   position: absolute;
-  right: 5%;
-  top: 50%;
+  right: 10%;
+  top: 42%; /* pehle 50% tha, ab thora upar kar diya */
   transform: translateY(-50%);
+  width: 38%; /* pehle 420px tha, ab chota kar diya taake bahar na nikle */
+  padding: 20px 10px;
   text-align: center;
-  background: transparent;
+  background: transparent; /* apna alag box khatam, pic wala box hi nazar aayega */
   border: none;
   box-shadow: none;
-  padding: 10px;
+  backdrop-filter: none;
+}
+
+#time {
+  font-size: 52px; /* pehle 68px tha, ab chota kiya taake andar fit ho */
+  color: #ffffff;
+  letter-spacing: 2px;
+  text-shadow: 0 0 15px rgba(255, 220, 150, 0.9);
+  white-space: nowrap; /* time ek hi line me rahega, tootega nahi */
+}
+
+#date {
+  margin-top: 8px;
+  font-size: 18px;
+  color: #ffffff;
+  letter-spacing: 3px;
+  text-transform: uppercase;
 }
 
 #time {
