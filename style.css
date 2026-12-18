@@ -4,65 +4,63 @@
   box-sizing: border-box;
 }
 
-@font-face {
-  font-family: 'Digital-7';
-  src: url('https://cdn.jsdelivr.net/gh/keshavgaur/digital-7@master/digital-7.ttf');
-}
-
 body {
-  height: 100vh;
-  width: 100vw;
-  overflow: hidden;
-  position: relative;
-  font-family: 'Digital-7', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #f2f0ec, #e3dfd7);
+  font-family: Arial, sans-serif;
 }
 
-body::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
+.clock-wrap {
+  position: relative;
+  width: min(96vw, 980px);
+  aspect-ratio: 1000 / 420;
+  filter: drop-shadow(0 0 28px rgba(255, 190, 90, .75))
+          drop-shadow(0 18px 28px rgba(60, 45, 25, .25));
+}
+
+.clock-wrap svg {
   width: 100%;
   height: 100%;
-  background-image: url('background.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  filter: blur(4px);
-  transform: scale(1.05);
-  z-index: -1;
+  display: block;
 }
 
-/* AB YE WALA BOX PIC WALE BOX KE ANDAR HOGA */
-.clock-box {
-  position: absolute !important;
-  left: 52% !important;
-  right: auto !important;
-  top: 38% !important;
-  transform: translateY(-50%) !important;
-  width: 42% !important;
-  max-width: 560px;
-  text-align: center !important;
-  background: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-  backdrop-filter: none !important;
-  padding: 0 !important;
+.time-box {
+  position: absolute;
+  right: 6.5%;
+  top: 29%;
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 0 6px rgba(255, 255, 255, .9),
+               0 0 18px rgba(255, 255, 255, .55);
+}
+
+.time-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
 }
 
 #time {
-  font-size: 4.2vw !important; /* ab ye khud hi chota bara ho jayega, bahar nahi niklega */
-  color: #ffffff;
-  letter-spacing: 2px;
-  white-space: nowrap !important;
+  font-family: 'DS-Digital', monospace;
+  font-size: clamp(42px, 9vw, 96px);
   line-height: 1;
-  text-shadow: 0 0 15px rgba(255, 220, 150, 0.9);
+  letter-spacing: 4px;
+}
+
+#ampm {
+  font-family: 'DS-Digital', monospace;
+  font-size: clamp(18px, 3.2vw, 34px);
+  margin-top: 10px;
+  letter-spacing: 2px;
 }
 
 #date {
-  margin-top: 6px;
-  font-size: 1.6vw !important;
-  color: #ffffff;
-  letter-spacing: 4px;
-  text-transform: uppercase;
+  font-family: 'DS-Digital', monospace;
+  font-size: clamp(20px, 3.6vw, 38px);
+  letter-spacing: 5px;
+  margin-top: 8px;
 }
