@@ -8,48 +8,98 @@
 <!-- Digital-7 font -->
 <link href="https://fonts.cdnfonts.com/css/digital-7-mono" rel="stylesheet">
 
+<!-- CSS file yahan jori hai -->
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="room">
+<div class="clock-wrap">
 
-  <!-- Clock -->
-  <div class="clock-wrap">
-    <img src="background.jpg" alt="Mountain clock background">
+  <!-- Peeche wali image: pahaar, chaand, parinday -->
+  <svg viewBox="0 0 1000 420" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#8f8b84"/>
+        <stop offset="45%" stop-color="#b8b0a2"/>
+        <stop offset="78%" stop-color="#e8d9b8"/>
+        <stop offset="100%" stop-color="#f7e3ae"/>
+      </linearGradient>
+      <linearGradient id="mountainBack" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#8a6a42"/>
+        <stop offset="100%" stop-color="#4a3823"/>
+      </linearGradient>
+      <linearGradient id="mountainFront" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#5d4630"/>
+        <stop offset="100%" stop-color="#241a10"/>
+      </linearGradient>
+      <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#fff8e6" stop-opacity=".95"/>
+        <stop offset="55%" stop-color="#fff2cf" stop-opacity=".45"/>
+        <stop offset="100%" stop-color="#fff2cf" stop-opacity="0"/>
+      </radialGradient>
+      <clipPath id="clockShape">
+        <path d="M367 95 L908 95 Q970 95 970 157 L970 263
+                 Q970 325 908 325 L367 325
+                 A195 195 0 1 1 367 95 Z"/>
+      </clipPath>
+    </defs>
 
-    <div class="time-box">
-      <div class="time-row">
-        <div id="time">--:--</div>
-        <div id="ampm">PM</div>
-      </div>
-      <div id="date">--.--.--</div>
+    <g clip-path="url(#clockShape)">
+      <rect width="1000" height="420" fill="url(#sky)"/>
+
+      <!-- Chaand -->
+      <circle cx="338" cy="128" r="72" fill="url(#moonGlow)"/>
+      <circle cx="338" cy="128" r="31" fill="#f6efdc"/>
+      <circle cx="326" cy="118" r="6" fill="#e3d9c2"/>
+      <circle cx="348" cy="140" r="4.5" fill="#e3d9c2"/>
+
+      <!-- Parinday -->
+      <g fill="none" stroke="#fff" stroke-width="2.4"
+         stroke-linecap="round" opacity=".9">
+        <path d="M405 150 q8 -7 16 0 q8 -7 16 0"/>
+        <path d="M440 172 q7 -6 14 0 q7 -6 14 0"/>
+        <path d="M735 262 q7 -6 14 0 q7 -6 14 0"/>
+      </g>
+
+      <!-- Peeche walay pahaar -->
+      <polygon fill="url(#mountainBack)" points="
+        0,420 0,300 70,238 120,282 205,168 258,150 320,238
+        385,205 455,272 530,238 600,292 680,258 760,305
+        845,282 925,238 1000,292 1000,420"/>
+      <polyline fill="none" stroke="#ffcf7d" stroke-width="5"
+        stroke-linejoin="round" opacity=".85" points="
+        70,238 120,282 205,168 258,150 320,238 385,205 455,272
+        530,238 600,292 680,258 760,305 845,282 925,238"/>
+
+      <!-- Aagay walay gehre pahaar -->
+      <polygon fill="url(#mountainFront)" opacity=".96" points="
+        0,420 0,335 95,268 160,322 245,238 330,330 420,282
+        510,342 620,300 720,350 830,315 930,270 1000,325 1000,420"/>
+      <polyline fill="none" stroke="#f4bd62" stroke-width="3"
+        stroke-linejoin="round" opacity=".8" points="
+        95,268 160,322 245,238 330,330 420,282 510,342
+        620,300 720,350 830,315 930,270"/>
+    </g>
+
+    <!-- Golden kinara -->
+    <path d="M367 95 L908 95 Q970 95 970 157 L970 263
+             Q970 325 908 325 L367 325
+             A195 195 0 1 1 367 95 Z"
+          fill="none" stroke="#e9c37c" stroke-width="3"/>
+  </svg>
+
+  <!-- Time, AM/PM aur date -->
+  <div class="time-box">
+    <div class="time-row">
+      <div id="time">--:--</div>
+      <div id="ampm">PM</div>
     </div>
-  </div>
-
-  <!-- Neeche sofa -->
-  <div class="sofa">
-    <div class="cushion cushion-1"></div>
-    <div class="cushion cushion-2"></div>
-    <div class="cushion cushion-3"></div>
-  </div>
-
-  <!-- Side par plant -->
-  <div class="plant">
-    <div class="leaf leaf-1"></div>
-    <div class="leaf leaf-2"></div>
-    <div class="leaf leaf-3"></div>
-    <div class="pot"></div>
-  </div>
-
-  <!-- Side par lamp -->
-  <div class="lamp">
-    <div class="lamp-shade"></div>
-    <div class="lamp-stand"></div>
+    <div id="date">--.--.--</div>
   </div>
 
 </div>
 
+<!-- JS file yahan jori hai -->
 <script src="script.js"></script>
 
 </body>
