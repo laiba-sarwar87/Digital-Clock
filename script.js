@@ -1,22 +1,29 @@
 function updateClock() {
   const now = new Date();
-  let h = now.getHours();
-  let m = now.getMinutes();
-  let s = now.getSeconds();
+  let hours = now.getHours();
+  const minutes = now.getMinutes();
 
-  let ampm = h >= 12 ? 'PM' : 'AM';
-  h = h % 12;
-  h = h ? h : 12; // 0 ko 12 kar do
+  // AM / PM decide karo
+  const ampm = hours >= 12 ? "PM" : "AM";
 
-  h = h < 10 ? '0' + h : h;
-  m = m < 10 ? '0' + m : m;
-  s = s < 10 ? '0' + s : s;
+  // 24 ghantay ko 12 ghantay mein badlo
+  hours = hours % 12;
+  if (hours === 0) hours = 12;
 
-  document.getElementById('time').textContent = h + ':' + m + ':' + s + ' ' + ampm;
+  // Ek number ho to aagay 0 lagao, jaise 9 -> 09
+  const hh = String(hours).padStart(2, "0");
+  const mm = String(minutes).padStart(2, "0");
 
-  const day = now.getDate();
-  const monthNames = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-  document.getElementById('date').textContent = day + ' ' + monthNames[now.getMonth()] + ' ' + now.getFullYear();
+  document.getElementById("time").textContent = hh + ":" + mm;
+  document.getElementById("ampm").textContent = ampm;
+
+  // Date: 18.12.26 walay format mein
+  const dd = String(now.getDate()).padStart(2, "0");
+  const mo = String(now.getMonth() + 1).padStart(2, "0");
+  const yy = String(now.getFullYear()).slice(-2);
+
+  document.getElementById("date").textContent = dd + "." + mo + "." + yy;
 }
-setInterval(updateClock, 1000);
-updateClock();
+
+updateClock();                  // Page khultay hi time dikhao
+setInterval(updateClock, 1000); // Har 1 second baad update karo
