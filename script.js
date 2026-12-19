@@ -22,7 +22,7 @@ function updateClock() {
   const mo = String(now.getMonth() + 1).padStart(2, "0");
   const yy = String(now.getFullYear());
 
-  document.getElementById("date").textContent = dd + "." + mo + "." + yy;
+  document.getElementById("date").textContent = dd + "." + mo + "." + yy + yy;
 }
 
 updateClock();                  // Page khultay hi time dikhao
