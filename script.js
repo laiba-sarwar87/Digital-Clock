@@ -20,7 +20,7 @@ function updateClock() {
   // Date: 18.12.26 walay format mein
   const dd = String(now.getDate()).padStart(2, "0");
   const mo = String(now.getMonth() + 1).padStart(2, "0");
-  const yy = String(now.getFullYear()).slice(-2);
+  const yy = String(now.getFullYear());
 
   document.getElementById("date").textContent = dd + "." + mo + "." + yy;
 }
